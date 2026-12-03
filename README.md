@@ -1,14 +1,21 @@
-## Olá! Eu sou a Mariane Firmino👋 
+# Olá! Eu sou a Mariane Firmino 👋
 
-Estudante do ensino médio integrado à informática, em busca de aprender e desenvolver novas habilidades em tecnologia. 💜
+Estudante do ensino médio integrado à informática, com foco em desenvolvimento web e banco de dados. Buscando minha primeira oportunidade na área. 💜
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Mari-Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-  <img align="center" alt="Mari-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Mari-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Mari-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Mari-MySQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
-</div
+## 🔭 Estudando agora
+- PHP com arquitetura MVC
+- Banco de dados MySQL
+
+## 🛠️ Tecnologias
+![Skills](https://skillicons.dev/icons?i=html,css,php,mysql,python,java,git)
+
+## 🚀 Projetos
+- **[CIT-ALMOXARIFADO](link)**: sistema de controle de almoxarifado.
+- **[ENFERMARIA](link)**: sistema para gestão da enfermaria (projeto final).
+- **[PORTFOLIO-PDS](link)**: portfólio em grupo com Banco de Dados, Linguagem de Programação e POO.
+
+## 📫 Contato
+[LinkedIn](link) · [E-mail](mailto:seu@email.com)
 <!--
 **mariane-firmino/mariane-firmino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
