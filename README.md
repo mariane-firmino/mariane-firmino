@@ -15,7 +15,7 @@ Estudante do ensino médio integrado à informática, com foco em desenvolviment
 - **[PORTFOLIO-PDS](link)**: portfólio em grupo com Banco de Dados, Linguagem de Programação e POO.
 
 ## 📫 Contato
-[LinkedIn]([link](https://www.linkedin.com/in/mariane-firmino/)) · [E-mail](mailto:marianecfm2024@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mariane-firmino/) · [E-mail](mailto:marianecfm2024@gmail.com)
 <!--
 **mariane-firmino/mariane-firmino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
